@@ -243,7 +243,7 @@ export const stats = [
   { value: 3, suffix: "+", label: "Projects Built" },
   { value: 1, suffix: "", label: "Internship" },
   { value: 8, suffix: ".0", label: "CGPA" },
-  { value: 1, suffix: "+", label: "Certification" },
+  { value: 3, suffix: "+", label: "Certification" },
 ];
 
 export const typingRoles = [
