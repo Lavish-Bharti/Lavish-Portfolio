@@ -1,0 +1,6 @@
+{
+  "name": "lavish-bharti-portfolio",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

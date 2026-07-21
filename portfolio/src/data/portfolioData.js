@@ -232,7 +232,7 @@ export const personalInfo = {
   available: true,
 
   social: {
-    github: "https://github.com/Lavish-Bharti",
+    github: "https://github.com/Lavish-Bharti/Lavish-Portfolio.git",
     linkedin: "https://www.linkedin.com/in/lavish-bharti-a6585a293",
     twitter: "https://x.com/586lavishbharti",
     youtube: "https://youtube.com/@lavishbharti-hi5pc",
@@ -259,12 +259,13 @@ export const skills = [
     icon: "⚛️",
     color: "rgba(79,142,247,0.12)",
     bars: [
-      { name: "React.js", pct: 90 },
-      { name: "JavaScript", pct: 88 },
-      { name: "Tailwind CSS", pct: 90 },
-      { name: "HTML/CSS", pct: 92 },
+      { name: "React.js", pct: 90, iconKey: "React" },
+      { name: "JavaScript", pct: 88, iconKey: "JS" },
+      { name: "Tailwind CSS", pct: 90, iconKey: "Tailwind" },
+      { name: "HTML5", pct: 92, iconKey: "HTML5" },
+      { name: "CSS3", pct: 90, iconKey: "CSS3" },
     ],
-    tags: ["React", "JavaScript", "Tailwind CSS", "HTML5", "CSS3"],
+    tags: ["React.js", "JavaScript", "Tailwind CSS", "HTML5", "CSS3"],
   },
 
   {
@@ -272,12 +273,15 @@ export const skills = [
     icon: "🖥️",
     color: "rgba(124,58,237,0.12)",
     bars: [
-      { name: "Node.js", pct: 80 },
-      { name: "Express.js", pct: 78 },
-      { name: "MongoDB", pct: 75 },
-      { name: "REST APIs", pct: 82 },
+      { name: "Node.js", pct: 80, iconKey: "Node" },
+      { name: "Express.js", pct: 78, iconKey: "Express" },
+      { name: "MongoDB", pct: 75, iconKey: "MongoDB" },
+      { name: "REST APIs", pct: 82, iconKey: "RestApi" },
+      { name: "JWT Authentication", pct: 78, iconKey: "JWT" },
+      { name: "CRUD", pct: 82, iconKey: "CRUD" },
+      { name: "Cloudinary", pct: 75, iconKey: "Cloudinary" },
     ],
-    tags: ["JWT", "Authentication", "CRUD", "Cloudinary"],
+    tags: ["Node.js", "Express.js", "MongoDB", "REST APIs", "JWT Auth", "CRUD", "Cloudinary"],
   },
 
   {
@@ -285,12 +289,13 @@ export const skills = [
     icon: "🛠️",
     color: "rgba(6,182,212,0.12)",
     bars: [
-      { name: "Git/GitHub", pct: 85 },
-      { name: "Postman", pct: 80 },
-      { name: "Java", pct: 75 },
-      { name: "DSA", pct: 80 },
+      { name: "Git", pct: 85, iconKey: "Git" },
+      { name: "GitHub", pct: 85, iconKey: "GitHub" },
+      { name: "Postman", pct: 80, iconKey: "Postman" },
+      { name: "Java", pct: 75, iconKey: "Java" },
+      { name: "DSA", pct: 80, iconKey: "DSA" },
     ],
-    tags: ["Git", "GitHub", "Postman", "Java"],
+    tags: ["Git", "GitHub", "Postman", "Java", "DSA"],
   },
 ];
 export const experience = [

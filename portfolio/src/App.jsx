@@ -24,6 +24,114 @@ const Icon = {
   Chk:  () => <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>,
 };
 
+/* ─── Technology Icons (inline SVG) ─────────────────────────── */
+const TechIcon = {
+  React: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="2" fill="#61DAFB" />
+      <ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" strokeWidth="1.5" transform="rotate(0 12 12)" />
+      <ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" strokeWidth="1.5" transform="rotate(60 12 12)" />
+      <ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" strokeWidth="1.5" transform="rotate(120 12 12)" />
+    </svg>
+  ),
+  JS: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <rect width="24" height="24" rx="4" fill="#F7DF1E" />
+      <path d="M11.5 17.5c.6.9 1.5 1.5 2.7 1.5 1.4 0 2.3-.7 2.3-1.8 0-1.2-.9-1.6-2.5-2.2l-.9-.4c-2.4-1-3.5-2.2-3.5-4.5 0-2.6 2-4.5 5.2-4.5 2.3 0 3.8.8 4.7 2.4l-2.2 1.4c-.5-.9-1.2-1.4-2.4-1.4-1.2 0-2 .7-2 1.6 0 1.1.7 1.5 2.4 2.1l.9.4c2.7 1.1 3.7 2.3 3.7 4.7 0 3.1-2.4 4.7-5.7 4.7-2.9 0-4.7-1.1-5.7-2.9l2.2-1.1z" fill="#000" />
+      <path d="M4.5 17.1l2.2-1.3c.4.8.8 1.4 1.7 1.4.9 0 1.5-.6 1.5-2.2V6h2.7v9.1c0 3.1-1.7 4.6-4.4 4.6-2.4 0-3.7-1.1-4.4-2.6z" fill="#000" />
+    </svg>
+  ),
+  Tailwind: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C7.666 17.818 9.027 19.2 12.001 19.2c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z" fill="#38BDF8" />
+    </svg>
+  ),
+  HTML5: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M3 3l1.7 17.5L12 22.5l7.3-2L21 3H3zm14.7 4.7h-9l.2 2.6h8.6l-.6 6.7-4.9 1.4-4.9-1.4-.3-3.7h2.5l.1 1.9 2.6.7 2.6-.7.3-3h-8l-.7-7.4h11.8l-.3 2.5z" fill="#E34F26" />
+    </svg>
+  ),
+  CSS3: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M3 3l1.7 17.5L12 22.5l7.3-2L21 3H3zm14.7 4.7h-9.3l.2 2.6h8.8l-.6 6.7-4.8 1.4-4.9-1.4-.3-3.7h2.5l.1 1.9 2.6.7 2.5-.7.3-3h-5.4l-.7-7.4h11.8l-.3 2.5z" fill="#1572B6" />
+    </svg>
+  ),
+  Node: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M12 2l9 5.2v10.4L12 22.8l-9-5.2V7.2L12 2zm0 2.4L5 8v8l7 4 7-4V8l-7-3.6z" fill="#339933" />
+      <path d="M12 6.5l4.5 2.6v5.2L12 16.9l-4.5-2.6V9.1L12 6.5z" fill="#5FA04E" />
+    </svg>
+  ),
+  Express: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M6 7.5L12 4l6 3.5v7L12 18l-6-3.5v-7z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+      <text x="12" y="13.5" fontSize="8" fontWeight="bold" textAnchor="middle" fill="currentColor">ex</text>
+    </svg>
+  ),
+  MongoDB: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M12 1.5s-4.5 4.8-4.5 10.2c0 3.7 2.4 6.8 5.7 7.7.3.1.6.1.9 0 3.3-.9 5.7-4 5.7-7.7C19.8 6.3 12 1.5 12 1.5zm.6 17.5v-7.1c1.8.3 3.1 1.9 3.1 3.8 0 1.9-1.3 3.4-3.1 3.3zm-1.2 0c-1.8.1-3.1-1.4-3.1-3.3 0-1.9 1.3-3.5 3.1-3.8v7.1z" fill="#47A248" />
+    </svg>
+  ),
+  RestApi: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4F8EF7" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="2" y="4" width="20" height="6" rx="2" />
+      <rect x="2" y="14" width="20" height="6" rx="2" />
+      <line x1="6" y1="7" x2="8" y2="7" />
+      <line x1="6" y1="17" x2="8" y2="17" />
+    </svg>
+  ),
+  JWT: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M12 2L4 5v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V5l-8-3z" fill="#FB015B" opacity="0.2" />
+      <path d="M12 2L4 5v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V5l-8-3z" stroke="#FB015B" strokeWidth="2" strokeLinejoin="round" />
+      <circle cx="12" cy="11" r="2" fill="#FB015B" />
+      <path d="M12 13v3" stroke="#FB015B" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+  ),
+  CRUD: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+      <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+    </svg>
+  ),
+  Cloudinary: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z" fill="#3448C5" />
+    </svg>
+  ),
+  Git: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M21.62 10.44l-8.06-8.06a2.4 2.4 0 00-3.39 0l-1.9 1.9 2.41 2.41a2.85 2.85 0 013.38 3.42l2.32 2.32a2.85 2.85 0 11-1.3 1.25l-2.07-2.07c-.4.15-.84.22-1.28.22a2.84 2.84 0 01-2.48-1.46L6.87 12.8v4.54a2.85 2.85 0 11-1.8-2.68V9.12a2.85 2.85 0 011.66-2.58L9.1 4.17l-1.9-1.9a2.4 2.4 0 00-3.39 0L.43 5.66a2.4 2.4 0 000 3.39l8.06 8.06a2.4 2.4 0 003.39 0l9.74-9.74a2.4 2.4 0 000-3.39z" fill="#F05032" />
+    </svg>
+  ),
+  GitHub: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+    </svg>
+  ),
+  Postman: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M13.5 2L3 13.5h7.5L9 22l12-12.5h-7.5L15 2z" fill="#FF6C37" />
+    </svg>
+  ),
+  Java: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M4.2 18.5s-1.1.8 1.4.9c3.1.2 7.7.2 10.9-.3 2.5-.4.5-1.2.5-1.2s-2 1.3-6.4 1.3c-4.4.1-6.4-.7-6.4-.7zm-1.1 2.7s-1 .9 1.6 1c3.5.2 8.7.2 12.4-.4 2.8-.5.6-1.3.6-1.3s-2.3 1.4-7.3 1.4c-5.1 0-7.3-0.7-7.3-0.7zm11.4-13.4s1.7 1.8-1.5 4.6c-2.6 2.2-6.1 3.4-8.7 1.1 0 0 2.2 1.1 4.7.7 3.2-.5 5.5-2.7 5.5-6.4zm-4-4.8s3.4 3.4-2.6 6.8c0 0 4.5-2 2.6-6.8zm-4.7 3s1.8 1.9-1.6 4.7c-2.7 2.2-6.3 3.5-9 1.2 0 0 2.3 1.1 4.9.7 3.3-.5 5.7-2.8 5.7-6.6z" fill="#E76F00" />
+    </svg>
+  ),
+  DSA: () => (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="12" cy="5" r="3" />
+      <circle cx="6" cy="18" r="3" />
+      <circle cx="18" cy="18" r="3" />
+      <line x1="10" y1="7.5" x2="7.5" y2="15.5" />
+      <line x1="14" y1="7.5" x2="16.5" y2="15.5" />
+    </svg>
+  ),
+};
+
 /* ─── Utility: scroll to section ───────────────────────────── */
 const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 
@@ -96,7 +204,7 @@ const Counter = ({ end, suffix = "" }) => {
 };
 
 /* ─── Skill bar ─────────────────────────────────────────────── */
-const SkillBar = ({ name, pct }) => {
+const SkillBar = ({ name, pct, iconKey }) => {
   const ref = useRef();
   const filled = useRef(false);
 
@@ -112,10 +220,15 @@ const SkillBar = ({ name, pct }) => {
     return () => observer.disconnect();
   }, [pct]);
 
+  const IconComponent = iconKey ? TechIcon[iconKey] : null;
+
   return (
     <div className="skill-bar-row" ref={ref}>
       <div className="skill-bar-top">
-        <span className="skill-bar-name">{name}</span>
+        <span className="skill-bar-name">
+          {IconComponent && <span className="tech-logo-icon"><IconComponent /></span>}
+          <span>{name}</span>
+        </span>
         <span className="skill-bar-pct">{pct}%</span>
       </div>
       <div className="skill-bar-track">
@@ -382,7 +495,7 @@ const Skills = () => (
               <div className="skill-icon" style={{ background: cat.color }}>{cat.icon}</div>
               <div className="skill-cat-name">{cat.category}</div>
             </div>
-            {cat.bars.map((bar, bi) => <SkillBar key={bi} name={bar.name} pct={bar.pct} />)}
+            {cat.bars.map((bar, bi) => <SkillBar key={bi} name={bar.name} pct={bar.pct} iconKey={bar.iconKey} />)}
             <div className="skill-tags">
               {cat.tags.map((tag, ti) => <span key={ti} className="skill-tag">{tag}</span>)}
             </div>
